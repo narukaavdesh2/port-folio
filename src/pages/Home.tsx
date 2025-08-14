@@ -35,7 +35,7 @@ const Home = () => {
                 className="mx-auto w-48 h-48 rounded-full overflow-hidden border-4 border-white dark:border-gray-800 shadow-2xl"
               >
                 <img
-                  src="../public/images/profile.jpg"
+                  src="/images/profile.jpg"
                   alt="Avdesh Singh"
                   className="w-full h-full object-cover"
                 />
